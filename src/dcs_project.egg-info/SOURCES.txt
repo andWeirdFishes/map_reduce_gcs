@@ -1,0 +1,12 @@
+pyproject.toml
+src/dcs_project/__init__.py
+src/dcs_project/fetch.py
+src/dcs_project/gcs_upload.py
+src/dcs_project/main.py
+src/dcs_project/mapreduce.py
+src/dcs_project.egg-info/PKG-INFO
+src/dcs_project.egg-info/SOURCES.txt
+src/dcs_project.egg-info/dependency_links.txt
+src/dcs_project.egg-info/entry_points.txt
+src/dcs_project.egg-info/requires.txt
+src/dcs_project.egg-info/top_level.txt

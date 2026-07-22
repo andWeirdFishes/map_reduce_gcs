@@ -1,0 +1,2 @@
+[console_scripts]
+mapreduce-run = dcs_project.main:main
